@@ -1,0 +1,22 @@
+ALEX BROWN
+Machine Learning Engineer
+Email: alex.brown@example.com | Phone: (555) 010-1003
+
+SUMMARY
+Machine learning engineer who turns data science prototypes into production systems.
+
+SKILLS
+Python, machine learning, scikit-learn, pandas, NumPy, TensorFlow, SQL, MLflow, AWS
+
+EXPERIENCE
+Machine Learning Engineer, DataBridge Analytics, 2022-2025
+- Trained classification and forecasting models for retail clients.
+- Built Python feature pipelines with pandas and scikit-learn.
+- Deployed monitored models using Docker and AWS.
+
+Data Scientist, Insight Labs, 2020-2022
+- Analyzed customer behavior and created predictive models.
+- Presented experiment results to product and engineering teams.
+
+EDUCATION
+M.S. Data Science, Example University, 2020

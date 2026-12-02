@@ -1,0 +1,22 @@
+SOPHIA PATEL
+Frontend Developer
+Email: sophia.patel@example.com | Phone: (555) 010-1006
+
+SUMMARY
+Frontend developer who creates responsive, accessible, and high-performing user interfaces.
+
+SKILLS
+JavaScript, TypeScript, React, Vue, HTML, CSS, accessibility, Figma, Jest, performance optimization
+
+EXPERIENCE
+Frontend Developer, PixelCraft Studio, 2021-2025
+- Built React applications for e-commerce and education customers.
+- Improved page performance and implemented WCAG accessibility fixes.
+- Created reusable component libraries with TypeScript.
+
+Web Developer, Finch Media, 2019-2021
+- Developed responsive marketing pages and interactive forms.
+- Collaborated closely with designers and content teams.
+
+EDUCATION
+B.S. Computer Engineering, Example State University, 2019
